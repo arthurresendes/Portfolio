@@ -13,6 +13,7 @@
     <script src="https://unpkg.com/scrollreveal"></script>
     <script src="reveal.js" defer></script>
     <script src="menu2.js" defer></script>
+    <script src="formulario.js" defer></script>
     <link rel="stylesheet" href="portfolio2.css">
 
     <link rel="icon" href="imagem/logo.png">
@@ -175,13 +176,16 @@ ReactJS/Docker)</a></div>
             <div class="interface">
                 <h2 class="titulo">FALE <span>COMIGO.</span></h2>
 
-                <form action="https://formspree.io/f/mkgbynja" method="POST" autocomplete="on">
+                <form id="contato-form" action="https://formspree.io/f/mkgbynja" method="POST" autocomplete="on">
                     <input class="formulario2" type="text" name="nome" id="nome" placeholder="Seu nome completo:"
                         required>
                     <input class="formulario3" type="text" name="email" id="email" placeholder="Seu e-mail:" required>
                     <input class="formulario4" type="text" name="telefone" id="telefone" placeholder="Seu celular:">
                     <textarea class="formulario5" name="msg" id="msg" placeholder="Sua mensagem:" required></textarea>
-                    <div class="btn-enviar formulario1"><input type="submit" value="ENVIAR"></div>
+                    <div class="btn-enviar formulario1">
+                        <input type="submit" value="ENVIAR">
+                        <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+                    </div>
                 </form>
 
             </div>
@@ -214,7 +218,4 @@ ReactJS/Docker)</a></div>
         </div>
     </footer>
 </body>
-
-
-
 </html>
