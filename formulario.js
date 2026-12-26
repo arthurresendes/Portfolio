@@ -45,7 +45,7 @@ form.addEventListener('submit', async (evento) => {
         }
 
         form.reset();
-        mostrarStatus('sucesso', 'Enviado com sucesso');
+        mostrarStatus('sucesso', 'E-mail enviado com sucesso');
     } catch (erro) {
         console.error('Falha de conexão:', erro);
         mostrarStatus('erro', 'Erro ao enviar e-mail');
